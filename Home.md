@@ -35,3 +35,8 @@ vue create [프로젝트명]
 - Save this as a preset for future projects?
   - N
 ```
+
+## 4. run project
+```
+npm run serve
+```
